@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "01e92a9f28c8a40ed1cb90fb6d0bb1a23fd6b780",
+  "source_commit": "706372ec21a05afc686f636c103f6e38807a4253",
+  "tier": "mock_data",
+  "notes": "Customer_Count.sql is a bare SQL fragment (select count(gender) from customers) with no PROC SQL wrapper and no customers table in the repo. The query is shipped verbatim in script.sas; autoexec.sas supplies a 10-row mock customers table with a gender column so the count runs. Result: 10."
+}
